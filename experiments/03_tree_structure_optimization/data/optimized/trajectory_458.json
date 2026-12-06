@@ -1,0 +1,3567 @@
+{
+  "complaint": {
+    "context": "ADULT",
+    "nacrs_code": "458",
+    "name": "20주 이상의 임신",
+    "raw_complaint": {
+      "name": "20주 이상의 임신",
+      "nacrs_code": "458",
+      "second_order_modifiers": [
+        {
+          "ktas_level": 1,
+          "condition": "1차 활력징후 1단계 만족"
+        },
+        {
+          "ktas_level": 1,
+          "condition": "태아의 일부분이 보이거나 탯줄 탈출"
+        },
+        {
+          "ktas_level": 1,
+          "condition": "지속되는 질 출혈"
+        },
+        {
+          "ktas_level": 1,
+          "condition": "발작 중 또는 발작 후 상태 (자간증)"
+        },
+        {
+          "ktas_level": 1,
+          "condition": "임신주수 > 20주, 복부 관통상"
+        },
+        {
+          "ktas_level": 1,
+          "condition": "태동이 없음"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "진통 (자궁수축 <= 5분 간격)"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "예정이 없었거나 의도치 않은 출산"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "태동이 감소함"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "임신주수 > 20주, 주요 복부 둔상"
+        },
+        {
+          "ktas_level": 2,
+          "condition": "고위험 물질의 오용"
+        },
+        {
+          "ktas_level": 3,
+          "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계"
+        },
+        {
+          "ktas_level": 3,
+          "condition": "진통 (자궁수축 > 5분 간격)"
+        },
+        {
+          "ktas_level": 3,
+          "condition": "질 출혈, 현재는 멈춤"
+        },
+        {
+          "ktas_level": 3,
+          "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg"
+        },
+        {
+          "ktas_level": 3,
+          "condition": "복부를 제외한 부위의 경증 외상"
+        },
+        {
+          "ktas_level": 3,
+          "condition": "양수 누출"
+        },
+        {
+          "ktas_level": 4,
+          "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+        }
+      ],
+      "first_order_modifiers_applicable": [
+        "중증 호흡곤란 (1)",
+        "쇼크 (1)",
+        "무의식 (U, GCS 3-8) (1)",
+        "중등도 호흡곤란 (2)",
+        "혈역학적 장애 (2)",
+        "의식변화 (V/P, GCS 9-13) (2)",
+        "열, 면역저하 상태 (2)",
+        "패혈증 의증 (3개 이상의 SIRS 기준 만족) (2)",
+        "경증 호흡곤란 (3)",
+        "비정상 맥박수지만 혈역학적으로 안정 (3)",
+        "전신염증반응증후군 (열을 포함한 2개의 SIRS 기준 만족) (3)",
+        "열 (아파 보임) (3)",
+        "열 (건강해 보임) (4)",
+        "급성 중심성 중증 통증 (8-10) (2)",
+        "출혈성 질환 (생명 혹은 사지를 소실할 정도의 위급한 출혈) (2)",
+        "고위험성 사고기전 (2)",
+        "급성 중심성 중등도 통증 (4-7) (3)",
+        "출혈성 질환 (중등도나 경도의 출혈) (3)",
+        "급성 중심성 경증 통증 (<4) (4)"
+      ]
+    }
+  },
+  "total_steps": 14,
+  "equivalence_vectors": 2637,
+  "trajectory": [
+    {
+      "step": 0,
+      "label": "T_0",
+      "move_type": "INIT",
+      "move_desc": "원본 성인 458 (20주 이상의 임신) 평면 트리 (21노드)",
+      "metrics": {
+        "score": 706.05,
+        "tokens": 993,
+        "num_nodes": 21,
+        "merged_count": 0,
+        "axis_switches": 16,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 0,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            }
+          ]
+        },
+        {
+          "node_id": "N05",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            }
+          ]
+        },
+        {
+          "node_id": "N06",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N09",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            }
+          ]
+        },
+        {
+          "node_id": "N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N13",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            }
+          ]
+        },
+        {
+          "node_id": "N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[적용 가능 1차 고려사항]: 중증 호흡곤란 (1) | 쇼크 (1) | 무의식 (U, GCS 3-8) (1) | 중등도 호흡곤란 (2) | 혈역학적 장애 (2) | 의식변화 (V/P, GCS 9-13) (2) | 열, 면역저하 상태 (2) | 패혈증 의증 (3개 이상의 SIRS 기준 만족) (2) | 경증 호흡곤란 (3) | 비정상 맥박수지만 혈역학적으로 안정 (3) | 전신염증반응증후군 (열을 포함한 2개의 SIRS 기준 만족) (3) | 열 (아파 보임) (3) | 열 (건강해 보임) (4) | 급성 중심성 중증 통증 (8-10) (2) | 출혈성 질환 (생명 혹은 사지를 소실할 정도의 위급한 출혈) (2) | 고위험성 사고기전 (2) | 급성 중심성 중등도 통증 (4-7) (3) | 출혈성 질환 (중등도나 경도의 출혈) (3) | 급성 중심성 경증 통증 (<4) (4)\n[증상별 2차 고려사항 (순차 평가 리스트)]:\n  1. (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. (KTAS 1단계) 태아의 일부분이 보이거나 탯줄 탈출\n  3. (KTAS 1단계) 지속되는 질 출혈\n  4. (KTAS 1단계) 발작 중 또는 발작 후 상태 (자간증)\n  5. (KTAS 1단계) 임신주수 > 20주, 복부 관통상\n  6. (KTAS 1단계) 태동이 없음\n  7. (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  8. (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  9. (KTAS 2단계) 예정이 없었거나 의도치 않은 출산\n  10. (KTAS 2단계) 태동이 감소함\n  11. (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  12. (KTAS 2단계) 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  13. (KTAS 2단계) 임신주수 > 20주, 주요 복부 둔상\n  14. (KTAS 2단계) 고위험 물질의 오용\n  15. (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  16. (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  17. (KTAS 3단계) 질 출혈, 현재는 멈춤\n  18. (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  19. (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  20. (KTAS 3단계) 양수 누출\n  21. (KTAS 4단계) 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 1,
+      "label": "T_1",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(6←13): 동일 축 '임신/분만/진통' 병합 (총 2규칙)",
+      "metrics": {
+        "score": 723.1,
+        "tokens": 1066,
+        "num_nodes": 20,
+        "merged_count": 1,
+        "axis_switches": 15,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 0,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            }
+          ]
+        },
+        {
+          "node_id": "N05",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            }
+          ]
+        },
+        {
+          "node_id": "N06+N13",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N09",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            }
+          ]
+        },
+        {
+          "node_id": "N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            }
+          ]
+        },
+        {
+          "node_id": "N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통] (KTAS 1단계) 태아의 일부분이 보이거나 탯줄 탈출\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적] (KTAS 1단계) 발작 중 또는 발작 후 상태 (자간증)\n  5. [긴급(1~2) | 임신/분만/진통] (KTAS 1단계) 임신주수 > 20주, 복부 관통상\n  6. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태동이 없음 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  7. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  8. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  9. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 예정이 없었거나 의도치 않은 출산\n  10. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 태동이 감소함\n  11. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  12. [긴급(1~2) | 의식/신경학적] (KTAS 2단계) 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  13. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  14. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  15. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  16. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  17. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  18. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  19. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 양수 누출\n  20. [응급/경증(3~5) | 임신/분만/진통] (KTAS 4단계) 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 2,
+      "label": "T_2",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(4←12): 동일 축 '의식/신경학적' 병합 (총 2규칙)",
+      "metrics": {
+        "score": 746.1,
+        "tokens": 1046,
+        "num_nodes": 19,
+        "merged_count": 2,
+        "axis_switches": 14,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 2,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N05",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            }
+          ]
+        },
+        {
+          "node_id": "N06+N13",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N09",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            }
+          ]
+        },
+        {
+          "node_id": "N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            }
+          ]
+        },
+        {
+          "node_id": "N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통] (KTAS 1단계) 태아의 일부분이 보이거나 탯줄 탈출\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 임신/분만/진통] (KTAS 1단계) 임신주수 > 20주, 복부 관통상\n  6. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태동이 없음 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  7. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  8. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  9. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 예정이 없었거나 의도치 않은 출산\n  10. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 태동이 감소함\n  11. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  12. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  13. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  14. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  15. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  16. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  17. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  18. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 양수 누출\n  19. [응급/경증(3~5) | 임신/분만/진통] (KTAS 4단계) 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 3,
+      "label": "T_3",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(5←6): 동일 축 '임신/분만/진통' 병합 (총 3규칙)",
+      "metrics": {
+        "score": 771.85,
+        "tokens": 1021,
+        "num_nodes": 18,
+        "merged_count": 3,
+        "axis_switches": 14,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 1,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N05+N06+N13",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N09",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            }
+          ]
+        },
+        {
+          "node_id": "N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            }
+          ]
+        },
+        {
+          "node_id": "N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통] (KTAS 1단계) 태아의 일부분이 보이거나 탯줄 탈출\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  6. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  7. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  8. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 예정이 없었거나 의도치 않은 출산\n  9. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 태동이 감소함\n  10. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  11. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  12. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  13. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  14. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  15. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  16. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  17. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 양수 누출\n  18. [응급/경증(3~5) | 임신/분만/진통] (KTAS 4단계) 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 4,
+      "label": "T_4",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(2←5): 동일 축 '임신/분만/진통' 병합 (총 4규칙)",
+      "metrics": {
+        "score": 799.6,
+        "tokens": 996,
+        "num_nodes": 17,
+        "merged_count": 4,
+        "axis_switches": 13,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 2,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N09",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            }
+          ]
+        },
+        {
+          "node_id": "N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            }
+          ]
+        },
+        {
+          "node_id": "N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  6. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  7. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 예정이 없었거나 의도치 않은 출산\n  8. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 태동이 감소함\n  9. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  10. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  11. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  12. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  13. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  14. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  15. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  16. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 양수 누출\n  17. [응급/경증(3~5) | 임신/분만/진통] (KTAS 4단계) 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 5,
+      "label": "T_5",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(16←17): 동일 축 '임신/분만/진통' 병합 (총 2규칙)",
+      "metrics": {
+        "score": 821.5,
+        "tokens": 970,
+        "num_nodes": 16,
+        "merged_count": 5,
+        "axis_switches": 13,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 2,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N09",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            }
+          ]
+        },
+        {
+          "node_id": "N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  6. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  7. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 예정이 없었거나 의도치 않은 출산\n  8. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 태동이 감소함\n  9. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  10. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  11. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  12. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  13. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  14. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  15. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  16. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 6,
+      "label": "T_6",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(2←7): 동일 축 '임신/분만/진통' 병합 (총 5규칙)",
+      "metrics": {
+        "score": 843.25,
+        "tokens": 945,
+        "num_nodes": 15,
+        "merged_count": 6,
+        "axis_switches": 13,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 2,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  6. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  7. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 태동이 감소함\n  8. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  9. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  10. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  11. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  12. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  13. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  14. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  15. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 7,
+      "label": "T_7",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(2←7): 동일 축 '임신/분만/진통' 병합 (총 6규칙)",
+      "metrics": {
+        "score": 865.0,
+        "tokens": 920,
+        "num_nodes": 14,
+        "merged_count": 7,
+        "axis_switches": 13,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 2,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  6. [긴급(1~2) | 임신/분만/진통] (KTAS 2단계) 진통 (자궁수축 <= 5분 간격)\n  7. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  8. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  9. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  10. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  11. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  12. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  13. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  14. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 8,
+      "label": "T_8",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(2←6): 동일 축 '임신/분만/진통' 병합 (총 7규칙)",
+      "metrics": {
+        "score": 896.6,
+        "tokens": 896,
+        "num_nodes": 13,
+        "merged_count": 8,
+        "axis_switches": 12,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 2,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10+N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 진통 (자궁수축 <= 5분 간격) / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  6. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  7. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  8. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  9. [응급/경증(3~5) | 임신/분만/진통] (KTAS 3단계) 진통 (자궁수축 > 5분 간격)\n  10. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  11. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  12. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  13. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    {
+      "step": 9,
+      "label": "T_9",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(9←13): 동일 축 '임신/분만/진통' 병합 (총 3규칙)",
+      "metrics": {
+        "score": 916.8,
+        "tokens": 868,
+        "num_nodes": 12,
+        "merged_count": 9,
+        "axis_switches": 11,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 5,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10+N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16+N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            },
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후] (KTAS 1단계) 1차 활력징후 1단계 만족\n  2. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 진통 (자궁수축 <= 5분 간격) / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 1차_활력징후] (KTAS 2단계) 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  6. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  7. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  8. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  9. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 진통 (자궁수축 > 5분 간격) / KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)\n  10. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  11. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  12. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상"
+    },
+    {
+      "step": 10,
+      "label": "T_10",
+      "move_type": "GROUP_MERGE",
+      "move_desc": "GROUP_MERGE(1←5): 동일 축 '1차_활력징후' 병합 (총 2규칙)",
+      "metrics": {
+        "score": 936.1,
+        "tokens": 846,
+        "num_nodes": 11,
+        "merged_count": 10,
+        "axis_switches": 10,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 8,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01+N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            },
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10+N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16+N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            },
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후 묶음] KTAS 1단계: 1차 활력징후 1단계 만족 / KTAS 2단계: 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  2. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 진통 (자궁수축 <= 5분 간격) / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  3. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  6. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  7. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  8. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 진통 (자궁수축 > 5분 간격) / KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)\n  9. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  10. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  11. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상"
+    },
+    {
+      "step": 11,
+      "label": "T_11",
+      "move_type": "SWAP",
+      "move_desc": "SWAP(2↔3): '임신/분만/진통' ↔ '출혈_양상'",
+      "metrics": {
+        "score": 940.1,
+        "tokens": 846,
+        "num_nodes": 11,
+        "merged_count": 10,
+        "axis_switches": 10,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 7,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01+N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            },
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10+N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N16+N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            },
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후 묶음] KTAS 1단계: 1차 활력징후 1단계 만족 / KTAS 2단계: 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  2. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  3. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 진통 (자궁수축 <= 5분 간격) / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  6. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  7. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  8. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 진통 (자궁수축 > 5분 간격) / KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)\n  9. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  10. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  11. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상"
+    },
+    {
+      "step": 12,
+      "label": "T_12",
+      "move_type": "SWAP",
+      "move_desc": "SWAP(8↔9): '임신/분만/진통' ↔ '출혈_양상'",
+      "metrics": {
+        "score": 944.1,
+        "tokens": 846,
+        "num_nodes": 11,
+        "merged_count": 10,
+        "axis_switches": 10,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 6,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01+N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            },
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10+N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N16+N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            },
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후 묶음] KTAS 1단계: 1차 활력징후 1단계 만족 / KTAS 2단계: 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  2. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  3. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 진통 (자궁수축 <= 5분 간격) / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  6. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  7. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  8. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  9. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 진통 (자궁수축 > 5분 간격) / KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)\n  10. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  11. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상"
+    },
+    {
+      "step": 13,
+      "label": "T_13",
+      "move_type": "SWAP",
+      "move_desc": "SWAP(9↔10): '임신/분만/진통' ↔ '혈압(SBP/DBP)'",
+      "metrics": {
+        "score": 948.1,
+        "tokens": 846,
+        "num_nodes": 11,
+        "merged_count": 10,
+        "axis_switches": 10,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 5,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01+N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            },
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10+N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N16+N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            },
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후 묶음] KTAS 1단계: 1차 활력징후 1단계 만족 / KTAS 2단계: 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  2. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  3. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 진통 (자궁수축 <= 5분 간격) / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  6. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  7. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  8. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  9. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  10. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 진통 (자궁수축 > 5분 간격) / KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)\n  11. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상"
+    },
+    {
+      "step": 14,
+      "label": "T* (T_14)",
+      "move_type": "SWAP",
+      "move_desc": "SWAP(10↔11): '임신/분만/진통' ↔ '외상/손상'",
+      "metrics": {
+        "score": 951.95,
+        "tokens": 847,
+        "num_nodes": 11,
+        "merged_count": 10,
+        "axis_switches": 10,
+        "cross_tier_inversions": 0,
+        "mixed_tier_nodes": 0,
+        "same_tier_inversions": 4,
+        "first_top_bonus": 15.0
+      },
+      "equivalence_checked": 2637,
+      "equivalence_pass": true,
+      "nodes": [
+        {
+          "node_id": "N01+N07",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "1차 활력징후 1단계 만족",
+              "orig_idx": 0
+            },
+            {
+              "ktas_level": 2,
+              "condition": "1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전",
+              "orig_idx": 6
+            }
+          ]
+        },
+        {
+          "node_id": "N03",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "지속되는 질 출혈",
+              "orig_idx": 2
+            }
+          ]
+        },
+        {
+          "node_id": "N02+N05+N06+N13+N09+N10+N08",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "태아의 일부분이 보이거나 탯줄 탈출",
+              "orig_idx": 1
+            },
+            {
+              "ktas_level": 1,
+              "condition": "임신주수 > 20주, 복부 관통상",
+              "orig_idx": 4
+            },
+            {
+              "ktas_level": 1,
+              "condition": "태동이 없음",
+              "orig_idx": 5
+            },
+            {
+              "ktas_level": 2,
+              "condition": "진통 (자궁수축 <= 5분 간격)",
+              "orig_idx": 7
+            },
+            {
+              "ktas_level": 2,
+              "condition": "예정이 없었거나 의도치 않은 출산",
+              "orig_idx": 8
+            },
+            {
+              "ktas_level": 2,
+              "condition": "태동이 감소함",
+              "orig_idx": 9
+            },
+            {
+              "ktas_level": 2,
+              "condition": "임신주수 > 20주, 주요 복부 둔상",
+              "orig_idx": 12
+            }
+          ]
+        },
+        {
+          "node_id": "N04+N12",
+          "axis": "의식/신경학적",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 1,
+              "condition": "발작 중 또는 발작 후 상태 (자간증)",
+              "orig_idx": 3
+            },
+            {
+              "ktas_level": 2,
+              "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)",
+              "orig_idx": 11
+            }
+          ]
+        },
+        {
+          "node_id": "N11",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "SBP > 160 mmHg 또는 DBP > 100 mmHg",
+              "orig_idx": 10
+            }
+          ]
+        },
+        {
+          "node_id": "N14",
+          "axis": "정신/중독/학대",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 2,
+              "condition": "고위험 물질의 오용",
+              "orig_idx": 13
+            }
+          ]
+        },
+        {
+          "node_id": "N15",
+          "axis": "1차_활력징후",
+          "is_first_order": true,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계",
+              "orig_idx": 14
+            }
+          ]
+        },
+        {
+          "node_id": "N17",
+          "axis": "출혈_양상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "질 출혈, 현재는 멈춤",
+              "orig_idx": 16
+            }
+          ]
+        },
+        {
+          "node_id": "N18",
+          "axis": "혈압(SBP/DBP)",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "SBP > 140 mmHg 또는 DBP > 90 mmHg",
+              "orig_idx": 17
+            }
+          ]
+        },
+        {
+          "node_id": "N19",
+          "axis": "외상/손상",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "복부를 제외한 부위의 경증 외상",
+              "orig_idx": 18
+            }
+          ]
+        },
+        {
+          "node_id": "N16+N20+N21",
+          "axis": "임신/분만/진통",
+          "is_first_order": false,
+          "rules": [
+            {
+              "ktas_level": 3,
+              "condition": "진통 (자궁수축 > 5분 간격)",
+              "orig_idx": 15
+            },
+            {
+              "ktas_level": 3,
+              "condition": "양수 누출",
+              "orig_idx": 19
+            },
+            {
+              "ktas_level": 4,
+              "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)",
+              "orig_idx": 20
+            }
+          ]
+        }
+      ],
+      "serialized": "[주호소]: 20주 이상의 임신 (NACRS 458)\n[평가 우선순위]: standard\n[최적화 결정 트리 (위에서 아래로 순서대로 확인, 상위 중증도 확정 시 즉시 종료)]:\n  1. [긴급(1~2) | 1차_활력징후 묶음] KTAS 1단계: 1차 활력징후 1단계 만족 / KTAS 2단계: 1차 활력징후 2단계, 중심성 통증 2단계, 출혈성 질환 2단계, 고위험 사고기전\n  2. [긴급(1~2) | 출혈_양상] (KTAS 1단계) 지속되는 질 출혈\n  3. [긴급(1~2) | 임신/분만/진통 묶음] KTAS 1단계: 태아의 일부분이 보이거나 탯줄 탈출 / KTAS 1단계: 임신주수 > 20주, 복부 관통상 / KTAS 1단계: 태동이 없음 / KTAS 2단계: 진통 (자궁수축 <= 5분 간격) / KTAS 2단계: 예정이 없었거나 의도치 않은 출산 / KTAS 2단계: 태동이 감소함 / KTAS 2단계: 임신주수 > 20주, 주요 복부 둔상\n  4. [긴급(1~2) | 의식/신경학적 묶음] KTAS 1단계: 발작 중 또는 발작 후 상태 (자간증) / KTAS 2단계: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)\n  5. [긴급(1~2) | 혈압(SBP/DBP)] (KTAS 2단계) SBP > 160 mmHg 또는 DBP > 100 mmHg\n  6. [긴급(1~2) | 정신/중독/학대] (KTAS 2단계) 고위험 물질의 오용\n  7. [응급/경증(3~5) | 1차_활력징후] (KTAS 3단계) 1차 활력징후 3단계, 중심성 통증 3단계, 출혈성 질환 3단계\n  8. [응급/경증(3~5) | 출혈_양상] (KTAS 3단계) 질 출혈, 현재는 멈춤\n  9. [응급/경증(3~5) | 혈압(SBP/DBP)] (KTAS 3단계) SBP > 140 mmHg 또는 DBP > 90 mmHg\n  10. [응급/경증(3~5) | 외상/손상] (KTAS 3단계) 복부를 제외한 부위의 경증 외상\n  11. [응급/경증(3~5) | 임신/분만/진통 묶음] KTAS 3단계: 진통 (자궁수축 > 5분 간격) / KTAS 3단계: 양수 누출 / KTAS 4단계: 임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    }
+  ]
+}

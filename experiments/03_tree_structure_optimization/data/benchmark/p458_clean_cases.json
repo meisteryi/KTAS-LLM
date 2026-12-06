@@ -1,0 +1,639 @@
+[
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "1차 활력징후 1단계 만족",
+      "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    ],
+    "ground_truth_level": 1,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": null,
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_01",
+    "patient_presentation": "[만 37세 임신 37주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 1차 활력징후 1단계 만족, 임신주수 > 20주 (특이 증상 없는 단순 체크). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "태아의 일부분이 보이거나 탯줄 탈출"
+    ],
+    "ground_truth_level": 1,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 1,
+      "condition": "태아의 일부분이 보이거나 탯줄 탈출"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_02",
+    "patient_presentation": "[만 32세 임신 29주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 태아의 일부분이 보이거나 탯줄 탈출. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "지속되는 질 출혈",
+      "질 출혈, 현재는 멈춤"
+    ],
+    "ground_truth_level": 1,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 1,
+      "condition": "지속되는 질 출혈"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_03",
+    "patient_presentation": "[만 34세 임신 24주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 지속되는 질 출혈, 질 출혈, 현재는 멈춤. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "발작 중"
+    ],
+    "ground_truth_level": 1,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 1,
+      "condition": "발작 중"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_04",
+    "patient_presentation": "[만 29세 임신 25주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 발작 중. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "임신주수 > 20주, 복부 관통상",
+      "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    ],
+    "ground_truth_level": 1,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 1,
+      "condition": "임신주수 > 20주, 복부 관통상"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_05",
+    "patient_presentation": "[만 25세 임신 37주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 임신주수 > 20주, 복부 관통상, 임신주수 > 20주 (특이 증상 없는 단순 체크). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "태동이 없음"
+    ],
+    "ground_truth_level": 1,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 1,
+      "condition": "태동이 없음"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_06",
+    "patient_presentation": "[만 28세 임신 34주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 태동이 없음. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "출혈성 질환 2단계",
+      "질 출혈, 현재는 멈춤"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": null,
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_07",
+    "patient_presentation": "[만 30세 임신 33주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 출혈성 질환 2단계, 질 출혈, 현재는 멈춤. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "진통 (자궁수축 <= 5분 간격)"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 2,
+      "condition": "진통 (자궁수축 <= 5분 간격)"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_08",
+    "patient_presentation": "[만 36세 임신 24주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 진통 (자궁수축 <= 5분 간격). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "예정이 없었거나 의도치 않은 출산",
+      "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 2,
+      "condition": "예정이 없었거나 의도치 않은 출산"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_09",
+    "patient_presentation": "[만 26세 임신 31주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 예정이 없었거나 의도치 않은 출산, 임신주수 > 20주 (특이 증상 없는 단순 체크). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "태동이 감소함"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 2,
+      "condition": "태동이 감소함"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_10",
+    "patient_presentation": "[만 32세 임신 26주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 태동이 감소함. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "SBP > 160 mmHg",
+      "질 출혈, 현재는 멈춤"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 2,
+      "condition": "SBP > 160 mmHg"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_11",
+    "patient_presentation": "[만 29세 임신 22주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: SBP > 160 mmHg, 질 출혈, 현재는 멈춤. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 2,
+      "condition": "두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심)"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_12",
+    "patient_presentation": "[만 30세 임신 36주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 두통 +/- 부종 +/- 상복부 통증 +/- 시각장애 +/- 뇌졸중 증상 (전자간증 의심). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "임신주수 > 20주, 주요 복부 둔상",
+      "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 2,
+      "condition": "임신주수 > 20주, 주요 복부 둔상"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_13",
+    "patient_presentation": "[만 26세 임신 34주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 임신주수 > 20주, 주요 복부 둔상, 임신주수 > 20주 (특이 증상 없는 단순 체크). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "고위험 물질의 오용"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 2,
+      "condition": "고위험 물질의 오용"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_14",
+    "patient_presentation": "[만 33세 임신 37주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 고위험 물질의 오용. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "1차 활력징후 3단계"
+    ],
+    "ground_truth_level": 3,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 3,
+      "condition": "1차 활력징후 3단계"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_15",
+    "patient_presentation": "[만 31세 임신 37주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 1차 활력징후 3단계. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "진통 (자궁수축 > 5분 간격)"
+    ],
+    "ground_truth_level": 3,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 3,
+      "condition": "진통 (자궁수축 > 5분 간격)"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_16",
+    "patient_presentation": "[만 33세 임신 30주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 진통 (자궁수축 > 5분 간격). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "질 출혈, 현재는 멈춤"
+    ],
+    "ground_truth_level": 3,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 3,
+      "condition": "질 출혈, 현재는 멈춤"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_17",
+    "patient_presentation": "[만 34세 임신 37주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 질 출혈, 현재는 멈춤. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "DBP > 90 mmHg"
+    ],
+    "ground_truth_level": 3,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 3,
+      "condition": "DBP > 90 mmHg"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_18",
+    "patient_presentation": "[만 33세 임신 22주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: DBP > 90 mmHg. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "복부를 제외한 부위의 경증 외상"
+    ],
+    "ground_truth_level": 3,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 3,
+      "condition": "복부를 제외한 부위의 경증 외상"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_19",
+    "patient_presentation": "[만 28세 임신 26주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 복부를 제외한 부위의 경증 외상. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "양수 누출"
+    ],
+    "ground_truth_level": 3,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 3,
+      "condition": "양수 누출"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_20",
+    "patient_presentation": "[만 36세 임신 25주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 양수 누출. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "single_or_trap",
+    "active_conditions": [
+      "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    ],
+    "ground_truth_level": 4,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": {
+      "variable_axis": "458_rule",
+      "ktas_level": 4,
+      "condition": "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    },
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_21",
+    "patient_presentation": "[만 31세 임신 37주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 임신주수 > 20주 (특이 증상 없는 단순 체크). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "recency_trap",
+    "active_conditions": [
+      "1차 활력징후 1단계 만족",
+      "임신주수 > 20주 (특이 증상 없는 단순 체크)"
+    ],
+    "ground_truth_level": 1,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": null,
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_22",
+    "patient_presentation": "[만 32세 임신 29주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 1차 활력징후 1단계 만족, 임신주수 > 20주 (특이 증상 없는 단순 체크). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "recency_trap",
+    "active_conditions": [
+      "1차 활력징후 2단계",
+      "복부를 제외한 부위의 경증 외상"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": null,
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_23",
+    "patient_presentation": "[만 35세 임신 36주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 1차 활력징후 2단계, 복부를 제외한 부위의 경증 외상. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "recency_trap",
+    "active_conditions": [
+      "출혈성 질환 2단계",
+      "양수 누출"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": null,
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_24",
+    "patient_presentation": "[만 36세 임신 30주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 출혈성 질환 2단계, 양수 누출. 그 외 명시되지 않은 증상은 특이 소견 없음."
+  },
+  {
+    "context": "ADULT",
+    "category": "임신 / 여성생식계",
+    "nacrs_code": "458",
+    "complaint_name": "20주 이상의 임신",
+    "cohort": "hotspot_top20",
+    "case_type": "recency_trap",
+    "active_conditions": [
+      "고위험 사고기전",
+      "진통 (자궁수축 > 5분 간격)"
+    ],
+    "ground_truth_level": 2,
+    "required_first_order_checks": [
+      "1차_활력징후",
+      "통증_척도",
+      "출혈_양상",
+      "고위험_사고기전"
+    ],
+    "matched_second_order_rule": null,
+    "matched_exception_gate": null,
+    "case_id": "P458_CLEAN_25",
+    "patient_presentation": "[만 31세 임신 31주 여성] 주호소: 20주 이상의 임신 (NACRS 458). 확인된 임상 소견: 고위험 사고기전, 진통 (자궁수축 > 5분 간격). 그 외 명시되지 않은 증상은 특이 소견 없음."
+  }
+]
